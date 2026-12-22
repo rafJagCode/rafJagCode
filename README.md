@@ -1,4 +1,4 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+![Rafał Jagielski, Software Developer. Building useful web apps.](./assets/profile-banner.svg)
 
 ###
 

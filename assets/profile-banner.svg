@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="286" viewBox="0 0 880 286" role="img" aria-labelledby="title summary">
+  <title id="title">Rafał Jagielski · Software Developer</title>
+  <desc id="summary">Building useful web apps.</desc>
+  <style>
+    @media (max-width: 480px) {
+      .name { font-size: 70px; }
+      .tagline { font-size: 33px; }
+      .illustration { transform: translate(115px, 20px) scale(.86); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0B1428"/>
+      <stop offset="1" stop-color="#102B43"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#2DD4BF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7DCDC8" stroke-opacity=".16"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".16"/>
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect x="475" y="0" width="405" height="286" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="frame">
+      <rect width="880" height="286" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="880" height="286" fill="url(#background)"/>
+    <ellipse cx="716" cy="145" rx="227" ry="180" fill="url(#glow)"/>
+    <rect x="475" width="405" height="286" fill="url(#grid)" mask="url(#grid-mask)"/>
+
+    <g transform="translate(42 46)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <path d="M0 10h16" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round"/>
+      <text x="27" y="16" fill="#80E8DA" font-size="18" font-weight="650" letter-spacing="2">SOFTWARE DEVELOPER</text>
+      <text class="name" x="-3" y="91" fill="#F2F9FF" font-size="63" font-weight="740" letter-spacing="-2.6">Rafał Jagielski</text>
+      <text class="tagline" x="0" y="155" fill="#80E8DA" font-size="31" font-weight="600">Building useful web apps.</text>
+    </g>
+
+    <g class="illustration">
+      <g fill="none" stroke="#6FEAD9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M530 86v-9a9 9 0 0 1 9-9h16m264 150h12a9 9 0 0 0 9-9v-18" opacity=".4"/>
+        <path d="M529 153h35m73-15h20a12 12 0 0 0 12-12V96h20m-52 57h54a14 14 0 0 1 14 14v23h43m-15-94h54a12 12 0 0 1 12 12v45m25 37h30" stroke-width="1.5" opacity=".55"/>
+        <path d="M601 190v28h70m43-153V43h87" opacity=".28" stroke-dasharray="3 7"/>
+        <circle cx="529" cy="153" r="3" fill="#6FEAD9" opacity=".65"/>
+        <circle cx="854" cy="190" r="3" fill="#6FEAD9" opacity=".65"/>
+        <circle cx="705" cy="190" r="3" fill="#6FEAD9"/>
+      </g>
+
+      <g fill="#0B1D32" stroke="#62D7C8">
+        <rect x="563" y="116" width="74" height="74" rx="17"/>
+        <rect x="685" y="67" width="58" height="58" rx="14" stroke-opacity=".75"/>
+        <rect x="747" y="152" width="76" height="76" rx="17"/>
+      </g>
+
+      <g fill="none" stroke="#96FBE9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m591 143-10 10 10 10m18-20 10 10-10 10m-5-26-8 32"/>
+        <rect x="698" y="84" width="32" height="24" rx="4"/>
+        <path d="M698 92h32m-25 7h10"/>
+        <path d="m772 172 34 17-15 4-6 15-13-36Zm19 21 9 10"/>
+      </g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="879" height="285" rx="21.5" fill="none" stroke="#519994" stroke-opacity=".55"/>
+</svg>
