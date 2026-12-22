@@ -14,7 +14,7 @@
 
 ###
 
-<p align="left">📬 You can contact me via email: <strong>jagielski.rafal.uwm@gmail.com</strong></p>
+[![Email me at jagielski.rafal.uwm@gmail.com](./assets/contact-email.svg)](mailto:jagielski.rafal.uwm@gmail.com)
 
 ###
 
